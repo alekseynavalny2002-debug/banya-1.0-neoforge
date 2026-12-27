@@ -104,13 +104,13 @@ public class BanyaItem extends Item {
                 .setValue(DoorBlock.HINGE, DoorHingeSide.LEFT)
         );
         String[][] layers = new String[][]{
-            {"    E    ", "BBBBBBB", "BBBBBBB", "BBBBBBB", "BBBBBBB", "BBBBBBB", "BBBBBBB", "BBBBBBB"},
-            {"  F F  ", "LWWdWWL", "WS    SW", "WS    SW", "WS    SW", "W      W", "W  P  W", "LWWWWWL"},
-            {"  F F  ", "LWWDWWL", "W      W", "W      G", "W      W", "W      W", "W  C  W", "LWWWWWL"},
-            {"  VVV  ", "LWWWWWL", "W      W", "W  I  W", "W      W", "W      W", "W  C  W", "LWWWWWL"},
-            {"         ", "RRRRRRR", "RrrrrrR", "RrrrrrR", "RrrrrrR", "RrrrrrR", "RrrCrrR", "RRRRRRR"},
-            {"         ", "         ", "         ", "         ", "         ", "         ", "    C    ", "         "},
-            {"         ", "         ", "         ", "         ", "         ", "         ", "    C    ", "         "}
+            {"   E   ", "BBBBBBB", "BBBBBBB", "BBBBBBB", "BBBBBBB", "BBBBBBB", "BBBBBBB", "BBBBBBB"},
+            {"  F F  ", "LWWdWWL", "WS   SW", "WS   SW", "WS   SW", "W     W", "W  P  W", "LWWWWWL"},
+            {"  F F  ", "LWWDWWL", "W     W", "W     G", "W     W", "W     W", "W  C  W", "LWWWWWL"},
+            {"  VVV  ", "LWWWWWL", "W     W", "W  I  W", "W     W", "W     W", "W  C  W", "LWWWWWL"},
+            {"       ", "RRRRRRR", "RrrrrrR", "RrrrrrR", "RrrrrrR", "RrrrrrR", "RrrCrrR", "RRRRRRR"},
+            {"       ", "       ", "       ", "       ", "       ", "       ", "   C   ", "       "},
+            {"       ", "       ", "       ", "       ", "       ", "       ", "   C   ", "       "}
         };
 
         for (int y = 0; y < layers.length; y++) {
@@ -129,3 +129,4 @@ public class BanyaItem extends Item {
         }
     }
 }
+
